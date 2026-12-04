@@ -1,0 +1,2025 @@
+<!DOCTYPE html>
+<html lang="en-GB" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta http-equiv="Content-Language" content="en-GB" />
+  <meta name="google" content="notranslate" />
+  <meta name="robots" content="notranslate, noindex" />
+  <title>Christmas is for Sharing — Advertising Techniques &amp; Language Escape Room</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=IBM+Plex+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pine-deep: #0b2219;
+      --pine-card: #123326;
+      --snow-parchment: #fbf7ee;
+      --holly-red: #b91c1c;
+      --candle-gold: #f59e0b;
+      --candle-bright: #fcd34d;
+      --frost-mint: #34d399;
+    }
+
+    html, body {
+      background-color: var(--pine-deep);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(185, 28, 28, 0.22) 0%, transparent 42%),
+        radial-gradient(circle at 88% 14%, rgba(245, 158, 11, 0.18) 0%, transparent 44%),
+        radial-gradient(circle at 50% 92%, rgba(16, 185, 129, 0.12) 0%, transparent 50%),
+        linear-gradient(180deg, #091c14 0%, #102b20 100%);
+      color: var(--snow-parchment);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .font-mono-code {
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    /* Festive Pine & Gold Bordered Card */
+    .festive-card {
+      background: linear-gradient(155deg, rgba(18, 51, 38, 0.96), rgba(11, 34, 25, 0.99));
+      border: 1px solid rgba(252, 211, 77, 0.36);
+      box-shadow: 0 22px 48px -14px rgba(4, 14, 10, 0.88), inset 0 1px 0 rgba(252, 211, 77, 0.18);
+    }
+
+    .snow-parchment {
+      background: linear-gradient(135deg, #fffdf8 0%, #f5ede0 100%);
+      color: #1c1917;
+      border-left: 5px solid #b91c1c;
+      border-top: 1px solid rgba(245, 158, 11, 0.45);
+      border-right: 1px solid rgba(245, 158, 11, 0.35);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.35);
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #fcd34d 0%, #d97706 100%);
+      color: #0b2219;
+      font-weight: 700;
+      box-shadow: 0 4px 16px rgba(245, 158, 11, 0.36);
+      transition: all 0.2s ease;
+    }
+
+    .gold-btn:hover:not(:disabled) {
+      background: linear-gradient(135deg, #fde68a 0%, #f59e0b 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 22px rgba(252, 211, 77, 0.50);
+    }
+
+    .gold-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .vault-locked {
+      background: rgba(9, 28, 20, 0.92);
+      border: 1px solid rgba(251, 247, 238, 0.22);
+      color: #94a3b8;
+    }
+
+    .vault-unlocked {
+      background: linear-gradient(180deg, rgba(185, 28, 28, 0.45), rgba(127, 29, 29, 0.65));
+      border: 1px solid #fcd34d;
+      color: #fde68a;
+      box-shadow: 0 0 14px rgba(252, 211, 77, 0.4);
+      animation: popScale 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    @keyframes popScale {
+      0% { transform: scale(0.75); }
+      60% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes twinkleLight {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.85); }
+    }
+
+    .twinkle-a { animation: twinkleLight 1.9s ease-in-out infinite; }
+    .twinkle-b { animation: twinkleLight 2.3s ease-in-out 0.6s infinite; }
+    .twinkle-c { animation: twinkleLight 2.1s ease-in-out 1.2s infinite; }
+
+    @keyframes shakeBox {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-6px); }
+      40%, 80% { transform: translateX(6px); }
+    }
+
+    .shake-anim {
+      animation: shakeBox 0.36s ease-in-out;
+    }
+
+    /* Subtle Falling Snowflakes Overlay */
+    #snow-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    /* Anti-Translation Mobile Selection & Context-Menu Lockdown */
+    .anti-translate-lock {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    input[type="text"] {
+      -webkit-user-select: text;
+      user-select: text;
+      -webkit-touch-callout: default;
+    }
+
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #0b2219; }
+    ::-webkit-scrollbar-thumb { background: #1e4d3b; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #f59e0b; }
+  </style>
+</head>
+<body translate="no" class="notranslate anti-translate-lock antialiased selection:bg-amber-400/30 selection:text-amber-200">
+
+  <!-- GENTLE CHRISTMAS SNOWFALL CANVAS -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- NON-INTRUSIVE AUTO-TRANSLATION WARNING BANNER -->
+  <div id="security-banner" translate="no" class="notranslate hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-50 w-[94%] max-w-xl rounded-xl bg-red-950/95 border-2 border-amber-400 text-amber-100 px-4 py-3 shadow-2xl flex items-center gap-3 text-xs sm:text-sm">
+    <span class="text-xl shrink-0">&#128737;</span>
+    <span id="security-banner-text" class="font-semibold tracking-wide">
+      AUTO-TRANSLATION BLOCKED — British English Locked.
+    </span>
+  </div>
+
+  <!-- STICKY FESTIVE HUD -->
+  <header translate="no" class="notranslate sticky top-0 z-40 border-b border-amber-400/30 bg-[#091c14]/95 backdrop-blur-md shadow-xl">
+    <!-- Decorative Fairy-Light Garland Strip -->
+    <div class="w-full h-1.5 bg-gradient-to-r from-red-700 via-amber-400 to-emerald-600 opacity-90"></div>
+
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5">
+        <!-- Brand -->
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <!-- Holly & Golden Bell Emblem -->
+            <div class="w-10 h-10 rounded-xl bg-red-900/50 border border-amber-400/50 flex items-center justify-center shrink-0 shadow-inner">
+              <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <!-- Holly Leaves -->
+                <path d="M18 11C13 7 7 9 6 14C10 15 14 14 18 11Z" fill="#10b981" stroke="#064e3b" stroke-width="1"/>
+                <path d="M18 11C23 7 29 9 30 14C26 15 22 14 18 11Z" fill="#10b981" stroke="#064e3b" stroke-width="1"/>
+                <!-- Golden Bell -->
+                <path d="M18 13C13.5 13 11 16.5 11 21L9 24H27L25 21C25 16.5 22.5 13 18 13Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.3"/>
+                <circle cx="18" cy="25.5" r="2.2" fill="#d97706"/>
+                <!-- Red Holly Berries -->
+                <circle cx="16.3" cy="11.2" r="2" fill="#ef4444"/>
+                <circle cx="19.7" cy="11.2" r="2" fill="#ef4444"/>
+                <circle cx="18" cy="9.2" r="2" fill="#dc2626"/>
+              </svg>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <h1 class="font-editorial text-base sm:text-lg md:text-xl font-bold tracking-wide text-amber-200 leading-tight">
+                  CHRISTMAS IS FOR SHARING
+                </h1>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-red-800/70 border border-amber-400/40 text-[10px] font-mono-code font-bold text-amber-200 uppercase">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-300 twinkle-a"></span>
+                  1914 AD LAB
+                </span>
+              </div>
+              <p class="text-[11px] sm:text-xs text-emerald-200/75">
+                Advertising Techniques &amp; Persuasive Language &bull; British English
+              </p>
+            </div>
+          </div>
+
+          <!-- Mobile 4-Digit Keepsake Tin Slots -->
+          <div class="flex lg:hidden items-center gap-1" aria-label="4-Digit Keepsake Tin Code">
+            <span class="text-[10px] uppercase tracking-wider text-amber-300 font-bold mr-0.5">Tin</span>
+            <div id="hud-vault-mobile" class="flex items-center gap-1 font-mono-code text-xs font-bold">
+              <span class="w-6 h-7 rounded flex items-center justify-center vault-locked">?</span>
+              <span class="w-6 h-7 rounded flex items-center justify-center vault-locked">?</span>
+              <span class="w-6 h-7 rounded flex items-center justify-center vault-locked">?</span>
+              <span class="w-6 h-7 rounded flex items-center justify-center vault-locked">?</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scoreboard & Desktop 4-Digit Keepsake Tin -->
+        <div class="flex flex-wrap items-center justify-between lg:justify-end gap-2 sm:gap-3 text-xs">
+          <div class="flex items-center gap-1.5 sm:gap-2 bg-[#123326] border border-emerald-700/70 rounded-xl px-2.5 py-1.5">
+            <div class="px-1.5">
+              <span class="text-[10px] uppercase text-emerald-200/70 block">Total</span>
+              <span id="hud-total" class="font-mono-code text-sm sm:text-base font-bold text-amber-300">0</span>
+            </div>
+            <div class="h-6 w-px bg-emerald-800"></div>
+            <div class="px-1.5">
+              <span class="text-[10px] uppercase text-emerald-200/70 block">Base</span>
+              <span id="hud-base" class="font-mono-code text-xs sm:text-sm font-semibold text-white">0<span class="text-emerald-400/60">/200</span></span>
+            </div>
+            <div class="h-6 w-px bg-emerald-800"></div>
+            <div class="px-1.5">
+              <span class="text-[10px] uppercase text-emerald-300 block">Bonus</span>
+              <span id="hud-bonus" class="font-mono-code text-xs sm:text-sm font-semibold text-emerald-300">+0</span>
+            </div>
+            <div class="h-6 w-px bg-emerald-800"></div>
+            <div class="px-1.5">
+              <span class="text-[10px] uppercase text-rose-300 block">Penalty</span>
+              <span id="hud-penalty" class="font-mono-code text-xs sm:text-sm font-semibold text-rose-300">0</span>
+            </div>
+          </div>
+
+          <div class="hidden lg:flex items-center gap-2 bg-[#123326] border border-amber-400/40 rounded-xl px-3 py-1.5">
+            <span class="text-[11px] uppercase tracking-wider text-amber-300 font-bold">Keepsake Tin:</span>
+            <div id="hud-vault-desktop" class="flex items-center gap-1 font-mono-code text-sm font-bold">
+              <span class="w-6 h-8 rounded-md flex items-center justify-center vault-locked">?</span>
+              <span class="w-6 h-8 rounded-md flex items-center justify-center vault-locked">?</span>
+              <span class="w-6 h-8 rounded-md flex items-center justify-center vault-locked">?</span>
+              <span class="w-6 h-8 rounded-md flex items-center justify-center vault-locked">?</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <main translate="no" class="notranslate relative z-10 max-w-5xl mx-auto px-3 sm:px-6 py-6 sm:py-8">
+
+    <!-- ===================================================================== -->
+    <!-- SCREEN 1: FESTIVE BRIEFING & COPYWRITER SIGN-IN                       -->
+    <!-- ===================================================================== -->
+    <section id="screen-intro" class="festive-card rounded-2xl p-5 sm:p-8 md:p-10 relative overflow-hidden">
+      <!-- Decorative Top Christmas Fairy Lights SVG -->
+      <svg viewBox="0 0 800 32" class="w-full h-7 mb-4 opacity-90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 6 Q100 24 200 6 T400 6 T600 6 T800 6" fill="none" stroke="#d97706" stroke-width="2"/>
+        <circle cx="50" cy="14" r="5" fill="#ef4444" class="twinkle-a"/>
+        <circle cx="150" cy="14" r="5" fill="#fcd34d" class="twinkle-b"/>
+        <circle cx="250" cy="14" r="5" fill="#10b981" class="twinkle-c"/>
+        <circle cx="350" cy="14" r="5" fill="#ef4444" class="twinkle-b"/>
+        <circle cx="450" cy="14" r="5" fill="#fcd34d" class="twinkle-a"/>
+        <circle cx="550" cy="14" r="5" fill="#10b981" class="twinkle-c"/>
+        <circle cx="650" cy="14" r="5" fill="#ef4444" class="twinkle-a"/>
+        <circle cx="750" cy="14" r="5" fill="#fcd34d" class="twinkle-b"/>
+      </svg>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center border-b border-amber-400/25 pb-6 mb-6">
+        <div class="lg:col-span-7">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-red-900/70 text-amber-200 border border-amber-400/40 mb-3">
+            &#127876; CHRISTMAS ADVERTISING ARCHIVE &bull; 1914 TRUCE
+          </span>
+          <h2 class="font-editorial text-3xl sm:text-4xl md:text-5xl font-bold text-amber-100 leading-tight mb-3">
+            The 1914 Keepsake Tin: <span class="text-amber-300 italic">Christmas Is for Sharing</span>
+          </h2>
+          <p id="intro-lead" class="text-emerald-100/90 text-sm sm:text-base leading-relaxed">
+            Welcome to the Christmas Creative Lab! Inspired by the famous 1914 Christmas Truce commercial—where British soldier Jim and German soldier Otto share a football match, a bar of chocolate, and a biscuit across No Man’s Land—your mission is to unlock the sealed 1914 Keepsake Tin!
+          </p>
+        </div>
+
+        <!-- Bespoke Festive 1914 Chocolate Tin & Holly Wreath SVG -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="w-full max-w-xs rounded-2xl bg-[#091c14] border border-amber-400/40 p-3 shadow-inner">
+            <svg viewBox="0 0 280 200" class="w-full h-auto" role="img" aria-label="1914 Christmas Chocolate Tin and Festive Wreath Illustration">
+              <defs>
+                <linearGradient id="festiveGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#fde68a"/>
+                  <stop offset="50%" stop-color="#f59e0b"/>
+                  <stop offset="100%" stop-color="#b45309"/>
+                </linearGradient>
+                <radialGradient id="warmCandle" cx="50%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#ef4444" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="#091c14" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="280" height="200" rx="12" fill="#0d261c"/>
+              <rect width="280" height="200" rx="12" fill="url(#warmCandle)"/>
+              <!-- Decorative Christmas Pine Wreath Behind Tin -->
+              <circle cx="140" cy="88" r="56" fill="none" stroke="#15803d" stroke-width="11" stroke-dasharray="12 5"/>
+              <circle cx="140" cy="88" r="56" fill="none" stroke="#22c55e" stroke-width="5" stroke-dasharray="7 10"/>
+              <!-- Red Ribbon Bow at Top of Wreath -->
+              <path d="M140 31C128 21 116 25 120 35C124 41 134 37 140 31Z" fill="#dc2626" stroke="#fca5a5" stroke-width="1"/>
+              <path d="M140 31C152 21 164 25 160 35C156 41 146 37 140 31Z" fill="#dc2626" stroke="#fca5a5" stroke-width="1"/>
+              <circle cx="140" cy="32" r="4" fill="#fcd34d"/>
+              <!-- Vintage 1914 Chocolate / Biscuit Tin -->
+              <rect x="82" y="54" width="116" height="72" rx="10" fill="#1e3a5f" stroke="url(#festiveGold)" stroke-width="3"/>
+              <rect x="90" y="62" width="100" height="56" rx="6" fill="#172554" stroke="#fcd34d" stroke-width="1.2"/>
+              <text x="140" y="88" text-anchor="middle" fill="#fde68a" font-family="Georgia, serif" font-size="12" font-weight="bold" letter-spacing="1.5">CHOCOLATE</text>
+              <text x="140" y="105" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="10" font-weight="bold">CHRISTMAS 1914</text>
+              <!-- Holly Berries on Corners -->
+              <circle cx="94" cy="144" r="4" fill="#ef4444"/>
+              <circle cx="102" cy="146" r="3.5" fill="#dc2626"/>
+              <circle cx="186" cy="144" r="4" fill="#ef4444"/>
+              <circle cx="178" cy="146" r="3.5" fill="#dc2626"/>
+              <!-- Banner -->
+              <rect x="24" y="162" width="232" height="24" rx="6" fill="#7f1d1d" stroke="#fcd34d" stroke-width="1.2"/>
+              <text x="140" y="178" text-anchor="middle" fill="#fef3c7" font-family="Georgia, serif" font-size="10" font-weight="bold" letter-spacing="1.5">CHRISTMAS IS FOR SHARING</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Narrative & British English Notice -->
+      <div class="space-y-4 text-emerald-100/90 text-sm sm:text-base leading-relaxed mb-6">
+        <p id="intro-body">
+          Across 20 festive advertising challenges, you will analyse how Christmas commercials persuade audiences using rhetorical devices, emotional storytelling, neologisms, hyperbole, repetition, slogans, and cause-related marketing. Every fifth challenge reveals one digit of the 4-digit Keepsake Tin code!
+        </p>
+
+        <div class="rounded-xl bg-red-950/60 border border-amber-400/40 p-4 text-amber-100 text-xs sm:text-sm flex items-start gap-3">
+          <span class="text-lg leading-none mt-0.5">&#127468;&#127463;</span>
+          <div>
+            <strong class="text-amber-300">British English &amp; Anti-Translation Shield:</strong> All answers must use standard <strong>British English</strong> spelling (e.g., <em>humour</em>, <em>colour</em>, <em>programme</em>, <em>centre</em>, <em>recognise</em>). Smartphone auto-translation is blocked and logged for your teacher’s report.
+          </div>
+        </div>
+      </div>
+
+      <!-- Scoring & 4 Advertising Chapters -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-7">
+        <div class="rounded-xl bg-[#0e291e] border border-emerald-700/70 p-4">
+          <h3 class="font-editorial text-lg font-bold text-amber-300 mb-2">
+            &#127873; Festive Scoring &amp; Rules
+          </h3>
+          <ul class="space-y-2 text-xs sm:text-sm text-emerald-100/90">
+            <li class="flex justify-between">
+              <span>20 Advertising Challenges (+10 pts)</span>
+              <span class="font-mono-code font-bold text-amber-200">Max 200 pts</span>
+            </li>
+            <li class="flex justify-between">
+              <span>First-attempt precision bonus</span>
+              <span class="font-mono-code font-bold text-emerald-300">+5 pts (Max +100)</span>
+            </li>
+            <li class="flex justify-between">
+              <span>Incorrect attempt (max 2 tries)</span>
+              <span class="font-mono-code font-bold text-rose-300">-3 pts</span>
+            </li>
+            <li class="flex justify-between">
+              <span>Copywriter’s Hint</span>
+              <span class="font-mono-code font-bold text-amber-300">-2 pts</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded-xl bg-[#0e291e] border border-emerald-700/70 p-4">
+          <h3 class="font-editorial text-lg font-bold text-amber-300 mb-2">
+            &#127775; Four Stages of the Campaign
+          </h3>
+          <ul class="space-y-1.5 text-xs sm:text-sm text-emerald-100/90">
+            <li><strong class="text-amber-200">1. Emotional Storytelling &amp; Devices:</strong> Q1–Q5 <span class="text-emerald-300/70">(Digit 1)</span></li>
+            <li><strong class="text-amber-200">2. Repetition, Hyperbole &amp; Rhetoric:</strong> Q6–Q10 <span class="text-emerald-300/70">(Digit 2)</span></li>
+            <li><strong class="text-amber-200">3. Neologisms &amp; Christmas Slogans:</strong> Q11–Q15 <span class="text-emerald-300/70">(Digit 3)</span></li>
+            <li><strong class="text-amber-200">4. Brand Heritage &amp; Ethical Ads:</strong> Q16–Q20 <span class="text-emerald-300/70">(Digit 4)</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Student Registration Form -->
+      <form id="start-form" class="rounded-xl bg-[#091c14]/90 border border-amber-400/35 p-4 sm:p-6 space-y-4">
+        <h3 class="font-editorial text-xl font-bold text-amber-300">
+          Junior Copywriter Sign-In
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="input-student-name" class="block text-xs font-semibold uppercase tracking-wider text-emerald-200 mb-1.5">
+              Student Name(s) <span class="text-rose-400">*</span>
+            </label>
+            <input
+              id="input-student-name"
+              type="text"
+              required
+              placeholder="e.g. In&ecirc;s Costa &amp; Diogo Alves"
+              class="w-full rounded-xl bg-[#123326] border border-emerald-700 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/25 px-3.5 py-2.5 text-sm text-white placeholder-emerald-400/40 outline-none transition"
+            />
+          </div>
+          <div>
+            <label for="input-student-class" class="block text-xs font-semibold uppercase tracking-wider text-emerald-200 mb-1.5">
+              Class &amp; Number <span class="text-rose-400">*</span>
+            </label>
+            <input
+              id="input-student-class"
+              type="text"
+              required
+              placeholder="e.g. 11.º A — N.º 14"
+              class="w-full rounded-xl bg-[#123326] border border-emerald-700 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/25 px-3.5 py-2.5 text-sm text-white placeholder-emerald-400/40 outline-none transition"
+            />
+          </div>
+        </div>
+        <div id="intro-error" class="hidden text-xs text-rose-300 font-medium">
+          Please enter both your name(s) and class/number to start the Christmas campaign.
+        </div>
+        <div class="pt-1 flex justify-end">
+          <button type="submit" class="gold-btn w-full sm:w-auto px-7 py-3 rounded-xl text-sm sm:text-base tracking-wide uppercase cursor-pointer">
+            Unwrap the Campaign &#10140;
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SCREEN 2: ACTIVE GAMEPLAY (4 CHAPTERS / 20 CHALLENGES)                -->
+    <!-- ===================================================================== -->
+    <section id="screen-game" class="hidden space-y-5">
+
+      <!-- Chapter Navigation & Illustration Header -->
+      <div class="festive-card rounded-2xl p-4 sm:p-5">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+          <div class="flex items-center gap-3.5">
+            <div id="topic-illustration" class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl bg-[#091c14] border border-amber-400/40 p-1.5 shrink-0 flex items-center justify-center"></div>
+            <div>
+              <span id="topic-badge" class="text-[11px] font-bold uppercase tracking-widest text-amber-300">
+                STAGE 1 OF 4
+              </span>
+              <h2 id="topic-title" class="font-editorial text-xl sm:text-2xl font-bold text-amber-100 leading-snug">
+                Stage 1: Emotional Storytelling &amp; Literary Devices
+              </h2>
+              <p id="topic-subtitle" class="text-xs text-emerald-200/75 mt-0.5">
+                Identify the exact advertising technique from the Stage 1 Technique Bank.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between md:justify-end gap-2 shrink-0">
+            <span id="progress-counter" class="text-xs font-mono-code text-amber-100 bg-[#0e291e] px-3 py-1.5 rounded-lg border border-emerald-700">
+              Completed: 0 / 20
+            </span>
+            <button
+              type="button"
+              onclick="openVaultModal()"
+              class="px-3.5 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider bg-red-800/80 text-amber-200 border border-amber-400/50 hover:bg-red-700 transition cursor-pointer"
+            >
+              &#127873; Keepsake Tin
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Stage Tabs -->
+        <div id="topic-tabs" class="grid grid-cols-2 lg:grid-cols-4 gap-2 mb-3"></div>
+
+        <!-- 20 Question Quick-Jump Pills -->
+        <div id="challenge-pills" class="flex flex-wrap items-center gap-1.5 pt-2.5 border-t border-emerald-800/70"></div>
+      </div>
+
+      <!-- Active Advertising Challenge Card -->
+      <div id="challenge-card" class="festive-card rounded-2xl p-5 sm:p-7">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="challenge-number-badge" class="px-3 py-1 rounded-lg bg-red-900/70 border border-amber-400/45 font-mono-code text-xs font-bold text-amber-200">
+              BRIEF 1 / 20
+            </span>
+            <span id="challenge-pattern-badge" class="px-3 py-1 rounded-lg bg-emerald-950/80 border border-emerald-500/40 font-mono-code text-xs font-medium text-emerald-200">
+              [Advertising Technique]
+            </span>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <span id="checkpoint-tag" class="hidden px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-200 text-xs font-bold">
+              &#128273; TIN DIGIT CHECKPOINT
+            </span>
+            <span id="attempts-badge" class="text-xs font-mono-code text-emerald-200 bg-[#0e291e] px-2.5 py-1 rounded-lg border border-emerald-800">
+              Attempts: 0 / 2
+            </span>
+          </div>
+        </div>
+
+        <!-- Stage 1 Technique Bank (Shown on Briefs 1-5) -->
+        <div id="technique-bank-box" class="hidden mb-5 rounded-xl bg-[#0e291e] border border-amber-400/45 p-3.5 sm:p-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-300">
+              &#127876; Stage 1 Advertising Technique Bank (Each term is used once in Briefs 1–5):
+            </span>
+            <span class="text-[11px] text-emerald-200/70">British English spelling</span>
+          </div>
+          <div id="technique-bank-pills" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <!-- Snow Parchment Commercial Scene / Copy Card with High-DPI Canvas -->
+        <div class="snow-parchment rounded-xl p-3.5 sm:p-4 mb-5">
+          <div class="flex items-center justify-between text-[11px] font-mono-code text-red-900 font-bold uppercase tracking-wider mb-2">
+            <span id="memo-speaker">&#127916; COMMERCIAL FRAME &amp; COPY ANALYSIS</span>
+            <span class="px-2 py-0.5 rounded bg-amber-200 border border-amber-500/50 text-[10px] text-stone-900">1914 ARCHIVE</span>
+          </div>
+          <div id="quote-canvas-wrapper" class="w-full overflow-hidden rounded-lg border border-amber-900/20">
+            <canvas id="quote-canvas" class="block w-full"></canvas>
+          </div>
+        </div>
+
+        <!-- Advertising Task Sentence -->
+        <div class="mb-5">
+          <div class="text-xs uppercase tracking-wider text-emerald-200/80 font-semibold mb-2">
+            Complete the analysis (<span id="task-instruction" class="text-amber-300">Identify the advertising term</span>):
+          </div>
+          <div id="challenge-sentence" class="text-base sm:text-lg text-amber-50 leading-relaxed bg-[#091c14] border border-emerald-800/80 rounded-xl p-4"></div>
+        </div>
+
+        <!-- Answer Input Area -->
+        <div id="challenge-input-area" class="mb-5"></div>
+
+        <!-- Optional Hint Box -->
+        <div id="hint-box" class="hidden mb-5 rounded-xl bg-amber-500/15 border border-amber-400/40 p-3.5 text-xs sm:text-sm text-amber-200">
+          <strong class="text-amber-300">&#128161; Copywriter’s Hint:</strong> <span id="hint-text"></span>
+        </div>
+
+        <!-- Instant Feedback Box -->
+        <div id="feedback-box" class="hidden mb-5 rounded-xl p-4 text-sm leading-relaxed"></div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-4 border-t border-emerald-800/70">
+          <button
+            id="btn-hint"
+            type="button"
+            onclick="requestHint()"
+            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-[#0e291e] hover:bg-[#163d2d] text-amber-300 border border-amber-400/35 transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            &#128161; Request Copywriter Hint (-2 pts)
+          </button>
+
+          <button
+            id="btn-submit"
+            type="button"
+            onclick="submitAnswer()"
+            class="gold-btn w-full sm:w-auto px-7 py-2.5 rounded-xl text-sm uppercase tracking-wider cursor-pointer"
+          >
+            Check Advertising Term
+          </button>
+        </div>
+      </div>
+
+      <!-- Prev / Next Navigation -->
+      <div class="flex items-center justify-between gap-3">
+        <button
+          id="btn-prev"
+          type="button"
+          onclick="navigateChallenge(-1)"
+          class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-[#123326] hover:bg-[#194534] text-emerald-100 border border-emerald-700 transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+        >
+          &larr; Previous Brief
+        </button>
+
+        <button
+          id="btn-next"
+          type="button"
+          onclick="navigateChallenge(1)"
+          class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-[#0e291e] hover:bg-[#163d2d] text-amber-300 border border-amber-400/35 transition cursor-pointer"
+        >
+          Next Brief &rarr;
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SCREEN 3: 4-DIGIT 1914 KEEPSAKE TIN KEYPAD                            -->
+    <!-- ===================================================================== -->
+    <section id="screen-vault" class="hidden festive-card rounded-2xl p-5 sm:p-8 text-center">
+      <div class="max-w-md mx-auto">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-red-900/70 text-amber-200 border border-amber-400/40 mb-3">
+          &#127873; THE 1914 CHOCOLATE &amp; BISCUIT TIN
+        </span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-amber-100 mb-2">
+          Enter the 4-Digit Tin Code
+        </h2>
+        <p class="text-xs sm:text-sm text-emerald-200/80 mb-6">
+          Combine the four checkpoint digits unlocked at Briefs 5, 10, 15, and 20 to open the keepsake tin.
+        </p>
+
+        <!-- 4 Unlocked Checkpoint Digit Cards -->
+        <div class="grid grid-cols-4 gap-2.5 mb-5">
+          <div class="rounded-xl bg-[#0e291e] border border-emerald-700 p-2.5">
+            <span class="block text-[10px] uppercase text-emerald-300/75">Stage 1</span>
+            <span id="vault-clue-0" class="font-mono-code text-base font-bold text-amber-300">?</span>
+          </div>
+          <div class="rounded-xl bg-[#0e291e] border border-emerald-700 p-2.5">
+            <span class="block text-[10px] uppercase text-emerald-300/75">Stage 2</span>
+            <span id="vault-clue-1" class="font-mono-code text-base font-bold text-amber-300">?</span>
+          </div>
+          <div class="rounded-xl bg-[#0e291e] border border-emerald-700 p-2.5">
+            <span class="block text-[10px] uppercase text-emerald-300/75">Stage 3</span>
+            <span id="vault-clue-2" class="font-mono-code text-base font-bold text-amber-300">?</span>
+          </div>
+          <div class="rounded-xl bg-[#0e291e] border border-emerald-700 p-2.5">
+            <span class="block text-[10px] uppercase text-emerald-300/75">Stage 4</span>
+            <span id="vault-clue-3" class="font-mono-code text-base font-bold text-amber-300">?</span>
+          </div>
+        </div>
+
+        <!-- 4-Digit Digital Readout -->
+        <div id="keypad-display-wrap" class="rounded-2xl bg-[#091c14] border-2 border-amber-400/50 p-4 mb-5 shadow-inner">
+          <div id="keypad-display" class="flex justify-center gap-3 font-mono-code text-2xl sm:text-3xl font-bold">
+            <span class="w-12 h-14 rounded-xl bg-[#123326] border border-emerald-700 flex items-center justify-center text-amber-300">_</span>
+            <span class="w-12 h-14 rounded-xl bg-[#123326] border border-emerald-700 flex items-center justify-center text-amber-300">_</span>
+            <span class="w-12 h-14 rounded-xl bg-[#123326] border border-emerald-700 flex items-center justify-center text-amber-300">_</span>
+            <span class="w-12 h-14 rounded-xl bg-[#123326] border border-emerald-700 flex items-center justify-center text-amber-300">_</span>
+          </div>
+          <p id="keypad-status" class="text-xs text-emerald-200/75 mt-2.5 min-h-[1rem]">
+            Enter 4-digit keepsake code...
+          </p>
+        </div>
+
+        <!-- Numeric Keypad -->
+        <div class="grid grid-cols-3 gap-2.5 max-w-xs mx-auto mb-6 font-mono-code">
+          <button type="button" onclick="pressDigit('1')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">1</button>
+          <button type="button" onclick="pressDigit('2')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">2</button>
+          <button type="button" onclick="pressDigit('3')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">3</button>
+          <button type="button" onclick="pressDigit('4')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">4</button>
+          <button type="button" onclick="pressDigit('5')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">5</button>
+          <button type="button" onclick="pressDigit('6')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">6</button>
+          <button type="button" onclick="pressDigit('7')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">7</button>
+          <button type="button" onclick="pressDigit('8')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">8</button>
+          <button type="button" onclick="pressDigit('9')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">9</button>
+          <button type="button" onclick="clearKeypad()" class="h-14 rounded-xl bg-red-900/80 hover:bg-red-800 active:scale-95 border border-red-400/50 text-base font-bold text-amber-200 transition cursor-pointer">CLR</button>
+          <button type="button" onclick="pressDigit('0')" class="h-14 rounded-xl bg-[#123326] hover:bg-[#1a4735] active:scale-95 border border-emerald-600 text-xl font-bold text-white transition cursor-pointer">0</button>
+          <button type="button" onclick="checkVaultCode()" class="h-14 rounded-xl bg-amber-400 hover:bg-amber-300 active:scale-95 border border-amber-200 text-base font-bold text-emerald-950 transition cursor-pointer">OPEN</button>
+        </div>
+
+        <button
+          type="button"
+          onclick="returnToChallenges()"
+          class="text-xs sm:text-sm text-emerald-200/80 hover:text-amber-300 underline underline-offset-4 cursor-pointer"
+        >
+          &larr; Return to Campaign Briefs
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SCREEN 4: KEEPSAKE TIN UNLOCKED & TEACHER REPORT SUMMARY              -->
+    <!-- ===================================================================== -->
+    <section id="screen-complete" class="hidden festive-card rounded-2xl p-5 sm:p-8 md:p-10">
+      <div class="text-center border-b border-amber-400/25 pb-6 mb-6">
+        <!-- Festive Star & Unlocked Gift Box SVG -->
+        <div class="w-24 h-24 mx-auto mb-3 rounded-2xl bg-red-950/70 border border-amber-400/60 p-2 shadow-lg flex items-center justify-center">
+          <svg viewBox="0 0 80 80" class="w-full h-full" aria-label="Unlocked Christmas Keepsake Tin">
+            <rect x="14" y="28" width="52" height="38" rx="7" fill="#7f1d1d" stroke="#fcd34d" stroke-width="2.5"/>
+            <rect x="36" y="28" width="8" height="38" fill="#fcd34d"/>
+            <polygon points="40,7 43,15 51,15 44.5,20 47,28 40,23 33,28 35.5,20 29,15 37,15" fill="#fde68a"/>
+            <path d="M28 48L36 56L53 39" fill="none" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="block text-xs font-bold uppercase tracking-widest text-amber-300 mb-1">
+          KEEPSAKE TIN UNLOCKED &bull; CODE 1914 VERIFIED
+        </span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-amber-200">
+          Merry Christmas — Campaign Mastered!
+        </h2>
+        <p class="text-sm text-emerald-100/90 max-w-xl mx-auto mt-2">
+          Wonderful work! You analysed all 20 advertising techniques and persuasive language features behind <em>Christmas Is for Sharing</em> and unlocked the 1914 Keepsake Tin.
+        </p>
+      </div>
+
+      <!-- Summary Table -->
+      <div class="overflow-hidden rounded-xl border border-emerald-700/80 bg-[#0e291e] mb-6">
+        <table class="w-full text-left text-xs sm:text-sm">
+          <tbody class="divide-y divide-emerald-800/70">
+            <tr>
+              <th class="px-4 py-3 font-semibold text-emerald-200/80 w-2/5">Copywriter Name(s)</th>
+              <td id="summary-name" class="px-4 py-3 font-semibold text-white">—</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3 font-semibold text-emerald-200/80">Class &amp; Number</th>
+              <td id="summary-class" class="px-4 py-3 font-semibold text-white">—</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3 font-semibold text-emerald-200/80">Date &amp; Time</th>
+              <td id="summary-date" class="px-4 py-3 font-mono-code text-emerald-100">—</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3 font-semibold text-emerald-200/80">Briefs Solved</th>
+              <td id="summary-completed" class="px-4 py-3 font-mono-code text-amber-200">20 / 20</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3 font-semibold text-emerald-200/80">Keepsake Tin Code</th>
+              <td id="summary-code" class="px-4 py-3 font-mono-code font-bold text-amber-300">1914</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3 font-semibold text-emerald-200/80">Base Score (Max 200)</th>
+              <td id="summary-base" class="px-4 py-3 font-mono-code text-white">0 pts</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3 font-semibold text-emerald-200/80">First-Try Bonuses (Max +100)</th>
+              <td id="summary-bonus" class="px-4 py-3 font-mono-code text-emerald-300">+0 pts</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3 font-semibold text-emerald-200/80">Penalties (Errors / Hints)</th>
+              <td id="summary-penalty" class="px-4 py-3 font-mono-code text-rose-300">0 pts</td>
+            </tr>
+            <tr>
+              <th class="px-4 py-3 font-semibold text-emerald-200/80">Blocked Translation Attempts</th>
+              <td id="summary-translation-attempts" class="px-4 py-3 font-mono-code font-semibold text-emerald-300">0</td>
+            </tr>
+            <tr class="bg-red-950/60">
+              <th class="px-4 py-3.5 font-editorial text-base sm:text-lg font-bold text-amber-300">FINAL SCORE (MAX 300)</th>
+              <td id="summary-total" class="px-4 py-3.5 font-mono-code text-lg sm:text-xl font-bold text-amber-300">0 pts</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Festive Exit Ticket Card -->
+      <div class="rounded-2xl bg-[#0e291e] border border-amber-400/45 p-4 sm:p-6 mb-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h3 class="font-editorial text-xl sm:text-2xl font-bold text-amber-300">
+            &#127903; Festive Exit Ticket — Copywriter Reflection
+          </h3>
+          <span class="px-2.5 py-0.5 rounded-full bg-red-900/70 border border-amber-400/35 text-[11px] font-mono-code text-amber-200">
+            INCLUDED IN TEACHER REPORT
+          </span>
+        </div>
+        <p class="text-xs sm:text-sm text-emerald-100/85 mb-4">
+          Before handing in your work, answer these three quick exit-ticket prompts in British English so your teacher can see what stood out in the 1914 campaign.
+        </p>
+
+        <div class="space-y-4">
+          <div>
+            <label for="exit-favourite-technique" class="block text-xs font-semibold uppercase tracking-wider text-amber-200 mb-1.5">
+              1. Which advertising technique in the 1914 film moved you most, and why?
+            </label>
+            <input
+              id="exit-favourite-technique"
+              type="text"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              translate="no"
+              placeholder="e.g. Juxtaposition — contrasting war trenches with silent night made the shared chocolate feel unforgettable."
+              class="notranslate w-full rounded-xl bg-[#091c14] border border-emerald-700 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/25 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-emerald-400/40 outline-none transition"
+            />
+          </div>
+
+          <div>
+            <label for="exit-sharing-message" class="block text-xs font-semibold uppercase tracking-wider text-amber-200 mb-1.5">
+              2. How does the slogan “Christmas is for sharing” work alongside the charity partnership?
+            </label>
+            <input
+              id="exit-sharing-message"
+              type="text"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              translate="no"
+              placeholder="e.g. It turns a festive story into real generosity by supporting veterans through The Royal British Legion."
+              class="notranslate w-full rounded-xl bg-[#091c14] border border-emerald-700 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/25 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-emerald-400/40 outline-none transition"
+            />
+          </div>
+
+          <div>
+            <label for="exit-tricky-point" class="block text-xs font-semibold uppercase tracking-wider text-amber-200 mb-1.5">
+              3. One technique or British English spelling I want to practise more:
+            </label>
+            <input
+              id="exit-tricky-point"
+              type="text"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              translate="no"
+              placeholder="e.g. Remembering British English spelling like 'recognise' and 'nostalgia' vs. 'hyperbole'."
+              class="notranslate w-full rounded-xl bg-[#091c14] border border-emerald-700 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/25 px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-emerald-400/40 outline-none transition"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Copy Results Button -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button
+          type="button"
+          onclick="copyResultsForTeacher()"
+          class="gold-btn w-full sm:w-auto px-6 py-3 rounded-xl text-sm uppercase tracking-wider cursor-pointer"
+        >
+          &#128203; Copy Results for Teacher
+        </button>
+      </div>
+
+      <div id="copy-toast" class="hidden mt-4 text-center">
+        <span class="inline-block px-4 py-2 rounded-xl bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-xs sm:text-sm font-semibold">
+          &#10003; Results copied to clipboard! Paste them into your submission message for your teacher.
+        </span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer translate="no" class="notranslate relative z-10 max-w-5xl mx-auto px-4 py-6 text-center text-xs text-emerald-300/60">
+    Christmas Is for Sharing (1914 Truce Commercial) &bull; ESL Advertising Techniques &amp; Language Escape Room (British English &bull; Translation Shield Active)
+  </footer>
+
+  <script>
+    // =========================================================================
+    // SUBTLE FESTIVE SNOWFALL ANIMATION
+    // =========================================================================
+    (function initSnowfall() {
+      const canvas = document.getElementById("snow-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      let width = (canvas.width = window.innerWidth);
+      let height = (canvas.height = window.innerHeight);
+
+      const flakes = Array.from({ length: 42 }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        r: Math.random() * 2.4 + 0.8,
+        speedY: Math.random() * 0.75 + 0.3,
+        driftX: (Math.random() - 0.5) * 0.4,
+        alpha: Math.random() * 0.45 + 0.2
+      }));
+
+      window.addEventListener("resize", () => {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      });
+
+      function animateSnow() {
+        ctx.clearRect(0, 0, width, height);
+        for (const f of flakes) {
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 250, 240, ${f.alpha})`;
+          ctx.fill();
+
+          f.y += f.speedY;
+          f.x += f.driftX;
+          if (f.y > height + 5) {
+            f.y = -5;
+            f.x = Math.random() * width;
+          }
+          if (f.x > width + 5) f.x = -5;
+          if (f.x < -5) f.x = width + 5;
+        }
+        requestAnimationFrame(animateSnow);
+      }
+      animateSnow();
+    })();
+
+    // =========================================================================
+    // ZERO-WIDTH NON-JOINER (\u200C) TOKEN SCRAMBLING HELPER
+    // =========================================================================
+    function scrambleForTranslators(text) {
+      if (!text) return "";
+      return String(text).replace(/[A-Za-z]{4,}/g, (word) => {
+        const mid = Math.floor(word.length / 2);
+        return word.slice(0, mid) + "\u200C" + word.slice(mid);
+      });
+    }
+
+    // =========================================================================
+    // 1. FOUR STAGE INLINE SVG ILLUSTRATIONS
+    // =========================================================================
+    const TOPIC_SVGS = [
+      // Stage 1: Emotional Storytelling & Literary Devices (Candle & Holly)
+      `<svg viewBox="0 0 80 80" class="w-full h-full" aria-hidden="true">
+        <rect width="80" height="80" rx="10" fill="#091c14"/>
+        <rect x="33" y="34" width="14" height="30" rx="3" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+        <path d="M40 16C44 22 44 28 40 31C36 28 36 22 40 16Z" fill="#f59e0b"/>
+        <circle cx="28" cy="62" r="4" fill="#dc2626"/>
+        <circle cx="52" cy="62" r="4" fill="#dc2626"/>
+      </svg>`,
+
+      // Stage 2: Persuasive Rhetoric & Hyperbole (Golden Megaphone & Star)
+      `<svg viewBox="0 0 80 80" class="w-full h-full" aria-hidden="true">
+        <rect width="80" height="80" rx="10" fill="#091c14"/>
+        <path d="M22 42L50 26V56L22 42Z" fill="#b91c1c" stroke="#fcd34d" stroke-width="2" stroke-linejoin="round"/>
+        <rect x="24" y="44" width="8" height="14" rx="2" fill="#fcd34d"/>
+        <polygon points="58,20 60,25 65,25 61,28 62,33 58,30 54,33 55,28 51,25 56,25" fill="#fde68a"/>
+      </svg>`,
+
+      // Stage 3: Neologisms & Christmas Slogans (Festive Gift Tag)
+      `<svg viewBox="0 0 80 80" class="w-full h-full" aria-hidden="true">
+        <rect width="80" height="80" rx="10" fill="#091c14"/>
+        <polygon points="22,22 48,22 60,40 48,58 22,58" fill="#15803d" stroke="#fcd34d" stroke-width="2"/>
+        <circle cx="30" cy="40" r="3.5" fill="#091c14" stroke="#fcd34d" stroke-width="1.5"/>
+        <line x1="38" y1="34" x2="50" y2="34" stroke="#fef3c7" stroke-width="2" stroke-linecap="round"/>
+        <line x1="38" y1="44" x2="48" y2="44" stroke="#fde68a" stroke-width="2" stroke-linecap="round"/>
+      </svg>`,
+
+      // Stage 4: Brand Heritage & Cause-Related Marketing (Red Remembrance Poppy)
+      `<svg viewBox="0 0 80 80" class="w-full h-full" aria-hidden="true">
+        <rect width="80" height="80" rx="10" fill="#091c14"/>
+        <circle cx="34" cy="34" r="14" fill="#dc2626"/>
+        <circle cx="46" cy="34" r="14" fill="#b91c1c"/>
+        <circle cx="34" cy="46" r="14" fill="#b91c1c"/>
+        <circle cx="46" cy="46" r="14" fill="#dc2626"/>
+        <circle cx="40" cy="40" r="7" fill="#1c1917" stroke="#fcd34d" stroke-width="1.5"/>
+      </svg>`
+    ];
+
+    // =========================================================================
+    // 2. FOUR CHAPTERS & 20 ADVERTISING TECHNIQUE CHALLENGES
+    // =========================================================================
+    const STAGE1_TECHNIQUE_BANK = [
+      "juxtaposition",
+      "symbolism",
+      "nostalgia",
+      "emotive language",
+      "sensory imagery"
+    ];
+
+    const TOPICS = [
+      {
+        id: 0,
+        short: "1. Emotional Storytelling",
+        title: "Stage 1: Emotional Storytelling & Imagery in the 1914 Advert",
+        subtitle: "Choose the exact advertising technique from the Stage 1 Technique Bank for each scene.",
+        digitIndex: 0
+      },
+      {
+        id: 1,
+        short: "2. Rhetorical Devices",
+        title: "Stage 2: Persuasive Language — Repetition, Hyperbole & Rhetoric",
+        subtitle: "Use the initial-letter and definition cues to name each persuasive language device.",
+        digitIndex: 1
+      },
+      {
+        id: 2,
+        short: "3. Neologisms & Slogans",
+        title: "Stage 3: Neologisms, Wordplay & Christmas Slogans",
+        subtitle: "Analyse invented festive words (neologisms), puns, alliteration, and memorable taglines.",
+        digitIndex: 2
+      },
+      {
+        id: 3,
+        short: "4. Brand & Ethics",
+        title: "Stage 4: Brand Heritage, Charity Partnerships & Calls to Action",
+        subtitle: "Complete the final stage on ethical Christmas advertising and Sainsbury's 1914 campaign.",
+        digitIndex: 3
+      }
+    ];
+
+    const CHALLENGES = [
+      // ==================== STAGE 1: EMOTIONAL STORYTELLING (1-5) ====================
+      {
+        id: 1,
+        topic: 0,
+        pattern: "[Technique Bank — Contrasting Two Opposites]",
+        speaker: "FRAME 1 — TRENCHES VS. SILENT NIGHT",
+        context: "In the commercial, freezing muddy trenches and barbed wire are placed directly beside the gentle melody of 'Stille Nacht' ('Silent Night') and a friendly game of football.",
+        instruction: "Choose the matching technique from the Stage 1 Technique Bank",
+        sentenceBefore: "Placing harsh wartime trenches side by side with a peaceful Christmas carol creates dramatic ",
+        bracketCue: "",
+        sentenceAfter: " to heighten emotional impact.",
+        placeholder: "Type one term from the Technique Bank...",
+        accepted: ["juxtaposition"],
+        displayAnswer: "juxtaposition",
+        hint: "Look at the Technique Bank: which noun means placing two contrasting images or ideas close together for effect?",
+        explanation: "'Juxtaposition' contrasts war and peace side by side, making the moment of human kindness deeply moving."
+      },
+      {
+        id: 2,
+        topic: 0,
+        pattern: "[Technique Bank — Object Representing a Deeper Idea]",
+        speaker: "FRAME 2 — THE CHOCOLATE BAR & BISCUIT",
+        context: "At the end of the advert, British soldier Jim discovers a blue chocolate bar in his pocket, while German soldier Otto finds a biscuit in his metal tin—gifts exchanged across enemy lines.",
+        instruction: "Choose the matching technique from the Stage 1 Technique Bank",
+        sentenceBefore: "In the commercial, the shared bar of chocolate and the biscuit serve as powerful ",
+        bracketCue: "",
+        sentenceAfter: " representing friendship, generosity, and peace.",
+        placeholder: "Type one term from the Technique Bank...",
+        accepted: ["symbolism"],
+        displayAnswer: "symbolism",
+        hint: "Look at the Technique Bank: which device uses everyday objects (food) to represent abstract ideas like peace and generosity?",
+        explanation: "'Symbolism' turns simple festive treats into emblems of shared humanity across borders."
+      },
+      {
+        id: 3,
+        topic: 0,
+        pattern: "[Technique Bank — Longing for Past Traditions]",
+        speaker: "FRAME 3 — SEPIA PHOTOGRAPHS & 1914 HERITAGE",
+        context: "Jim gazes at a black-and-white photograph of his sweetheart back home, evoking warm memories of family Christmases past.",
+        instruction: "Choose the matching technique from the Stage 1 Technique Bank",
+        sentenceBefore: "The vintage 1914 setting and sepia family photograph appeal strongly to viewers’ sense of ",
+        bracketCue: "",
+        sentenceAfter: " during the festive season.",
+        placeholder: "Type one term from the Technique Bank...",
+        accepted: ["nostalgia"],
+        displayAnswer: "nostalgia",
+        hint: "Look at the Technique Bank: which noun describes a sentimental longing for the past and cherished traditions?",
+        explanation: "'Nostalgia' is one of the most powerful drivers in British Christmas advertising, connecting brands with timeless family warmth."
+      },
+      {
+        id: 4,
+        topic: 0,
+        pattern: "[Technique Bank — Appeal to Sight, Sound & Touch]",
+        speaker: "FRAME 4 — CRUNCHING SNOW, LANTERN GLOW & CHORUS",
+        context: "Viewers see snowflakes falling on woollen greatcoats, hear soldiers’ boots crunching on frozen grass, and feel the warmth of glowing lanterns.",
+        instruction: "Choose the matching technique from the Stage 1 Technique Bank",
+        sentenceBefore: "Descriptions of glowing lanterns, falling snow, and acoustic singing rely on vivid ",
+        bracketCue: "",
+        sentenceAfter: " to immerse the audience in the scene.",
+        placeholder: "Type one term from the Technique Bank...",
+        accepted: ["sensory imagery"],
+        displayAnswer: "sensory imagery",
+        hint: "Look at the Technique Bank: which two-word phrase refers to language and visuals that appeal to the five senses?",
+        explanation: "'Sensory imagery' makes viewers feel as though they are standing on the snowy field themselves."
+      },
+      {
+        id: 5,
+        topic: 0,
+        pattern: "[Technique Bank — Words Chosen to Stir Feelings]",
+        speaker: "FRAME 5 — CHARITY APPEAL VOICEOVER",
+        context: "Campaign posters accompanying the commercial describe 'heartwarming moments of hope, sacrifice, and togetherness' to inspire compassion.",
+        instruction: "Choose the matching technique from the Stage 1 Technique Bank",
+        sentenceBefore: "Words such as 'heartwarming', 'hope', and 'togetherness' are examples of ",
+        bracketCue: "",
+        sentenceAfter: " designed to trigger sympathy and generosity.",
+        placeholder: "Type one term from the Technique Bank...",
+        accepted: ["emotive language"],
+        displayAnswer: "emotive language",
+        checkpointDigitIndex: 0,
+        checkpointDigitValue: "1",
+        hint: "Look at the remaining two-word phrase in the Technique Bank: words deliberately chosen to evoke strong feelings.",
+        explanation: "'Emotive language' steers the audience's emotional response. Checkpoint 1 unlocked — Tin Digit 1 is 1!"
+      },
+
+      // ==================== STAGE 2: RHETORICAL DEVICES (6-10) ====================
+      {
+        id: 6,
+        topic: 1,
+        pattern: "[Device: Exaggeration for Emphasis — starts with 'h']",
+        speaker: "CHRISTMAS COPYWRITING WORKSHOP — EXAMPLE A",
+        context: "Many festive adverts boast: 'The greatest Christmas feast in history—a million flavours in every single bite!'",
+        instruction: "Name the persuasive language technique (starts with 'h')",
+        sentenceBefore: "Claiming a Christmas pudding delivers 'a million flavours in every single bite' is an example of ",
+        bracketCue: "(h _ _ _ _ _ _ _ _ — deliberate exaggeration)",
+        sentenceAfter: ".",
+        placeholder: "Type the 9-letter rhetorical term...",
+        accepted: ["hyperbole"],
+        displayAnswer: "hyperbole",
+        hint: "Starts with 'h' and ends with 'e' (9 letters): deliberate exaggeration not meant to be taken literally.",
+        explanation: "'Hyperbole' uses dramatic exaggeration ('the greatest in history', 'a million flavours') to make a product sound extraordinary."
+      },
+      {
+        id: 7,
+        topic: 1,
+        pattern: "[Device: Repeating Key Words — starts with 'r']",
+        speaker: "CHRISTMAS COPYWRITING WORKSHOP — EXAMPLE B",
+        context: "Consider a festive radio advert that chants: 'Share a smile. Share a song. Share the magic of Christmas.'",
+        instruction: "Name the persuasive language technique (starts with 'r')",
+        sentenceBefore: "Repeating the verb 'Share' at the start of three consecutive clauses is an example of ",
+        bracketCue: "(r _ _ _ _ _ _ _ _ _ — repeating words for emphasis)",
+        sentenceAfter: ".",
+        placeholder: "Type the 10-letter rhetorical term...",
+        accepted: ["repetition"],
+        displayAnswer: "repetition",
+        hint: "Starts with 'r' (10 letters): repeating the same word or phrase so the brand message sticks in memory.",
+        explanation: "'Repetition' reinforces the central theme ('Share') and creates a memorable rhythm."
+      },
+      {
+        id: 8,
+        topic: 1,
+        pattern: "[Device: Question Requiring No Answer — 2 words: 'r_______ q_______']",
+        speaker: "CHRISTMAS COPYWRITING WORKSHOP — EXAMPLE C",
+        context: "A holiday charity billboard asks commuters: 'Isn’t Christmas meant to be shared with everyone?'",
+        instruction: "Name the 2-word persuasive device",
+        sentenceBefore: "Asking 'Isn’t Christmas meant to be shared with everyone?' without expecting a spoken reply is a ",
+        bracketCue: "(r _ _ _ _ _ _ _ _  q _ _ _ _ _ _ _)",
+        sentenceAfter: ".",
+        placeholder: "2 words: r... q...",
+        accepted: ["rhetorical question"],
+        displayAnswer: "rhetorical question",
+        hint: "Two words: 'rhetorical' + 'question' — a question asked to make the reader agree automatically.",
+        explanation: "A 'rhetorical question' prompts viewers to reflect and mentally agree with the advertiser's message."
+      },
+      {
+        id: 9,
+        topic: 1,
+        pattern: "[Device: Three Parallel Elements — 3 words: 'r___ o_ t____']",
+        speaker: "CHRISTMAS COPYWRITING WORKSHOP — EXAMPLE D",
+        context: "A supermarket festive brochure describes its hamper as 'rich, indulgent, and unforgettable'.",
+        instruction: "Name the 3-word persuasive pattern",
+        sentenceBefore: "Grouping three rhythmic adjectives together ('rich, indulgent, and unforgettable') uses the ",
+        bracketCue: "(r _ _ _  o _  t _ _ _ _)",
+        sentenceAfter: ".",
+        placeholder: "3 words: rule of ...",
+        accepted: ["rule of three", "the rule of three", "triad", "tricolon"],
+        displayAnswer: "rule of three",
+        hint: "Three words ('rule of three'): sets of three words or phrases feel naturally complete and persuasive in English.",
+        explanation: "The 'rule of three' gives advertising copy balance, rhythm, and memorability."
+      },
+      {
+        id: 10,
+        topic: 1,
+        pattern: "[Device: Comparison Using 'Like' or 'As' — starts with 's']",
+        speaker: "CHRISTMAS COPYWRITING WORKSHOP — EXAMPLE E",
+        context: "A winter confectionery tagline reads: 'Velvety Belgian truffles that melt like fresh December snow.'",
+        instruction: "Name the figurative comparison device (starts with 's')",
+        sentenceBefore: "Comparing melting chocolate truffles to falling snow using the word 'like' is a ",
+        bracketCue: "(s _ _ _ _ _ — comparison using 'like' or 'as')",
+        sentenceAfter: ".",
+        placeholder: "Type the 6-letter term...",
+        accepted: ["simile"],
+        displayAnswer: "simile",
+        checkpointDigitIndex: 1,
+        checkpointDigitValue: "9",
+        hint: "Starts with 's' (6 letters): an explicit comparison using 'like' or 'as'.",
+        explanation: "A 'simile' compares two different things with 'like' or 'as'. Checkpoint 2 unlocked — Tin Digit 2 is 9!"
+      },
+
+      // ==================== STAGE 3: NEOLOGISMS & SLOGANS (11-15) ====================
+      {
+        id: 11,
+        topic: 2,
+        pattern: "[Device: Newly Coined / Blended Word — starts with 'n']",
+        speaker: "FESTIVE BRANDING LAB — INVENTED WORDS",
+        context: "At Christmas, brands love inventing catchy blended words such as 'Choctastic', 'Giftspiration', 'Snowmazing', or 'Merrylicious'!",
+        instruction: "Name the term for a newly invented word in advertising (starts with 'n')",
+        sentenceBefore: "A newly coined or blended word created by copywriters—such as 'Choctastic' or 'Giftspiration'—is called a ",
+        bracketCue: "(n _ _ _ _ _ _ _ _ — newly invented word)",
+        sentenceAfter: ".",
+        placeholder: "Type the 9-letter term...",
+        accepted: ["neologism", "portmanteau", "blend"],
+        displayAnswer: "neologism",
+        hint: "Starts with 'n' (9 letters, from Greek 'neo' = new + 'logos' = word): a newly coined word or expression.",
+        explanation: "A 'neologism' (often formed as a blend/portmanteau) grabs attention and makes a product name playful and distinctive."
+      },
+      {
+        id: 12,
+        topic: 2,
+        pattern: "[Device: Repeated Initial Consonant Sounds — starts with 'a']",
+        speaker: "FESTIVE BRANDING LAB — SOUND PATTERNS",
+        context: "A Christmas bakery advertises 'Crisp, crumbly cranberry crackers for cosy Christmas evenings.'",
+        instruction: "Name the sound device repeating initial consonant sounds (starts with 'a')",
+        sentenceBefore: "Repeating the initial /k/ sound in 'crisp, crumbly cranberry crackers' is an example of ",
+        bracketCue: "(a _ _ _ _ _ _ _ _ _ _ _ — same starting consonant sound)",
+        sentenceAfter: ".",
+        placeholder: "Type the 12-letter term...",
+        accepted: ["alliteration"],
+        displayAnswer: "alliteration",
+        hint: "Starts with 'a' (12 letters): repeating the same consonant sound at the beginning of nearby words.",
+        explanation: "'Alliteration' gives festive slogans a musical, tongue-pleasing quality that consumers easily remember."
+      },
+      {
+        id: 13,
+        topic: 2,
+        pattern: "[Device: Play on Words / Double Meaning — starts with 'p']",
+        speaker: "FESTIVE BRANDING LAB — HUMOUR & WORDPLAY",
+        context: "A Christmas jumper shop displays a cheeky window sign: 'Sleigh my name, sleigh my name!' and 'Have your elf a merry little Christmas!'",
+        instruction: "Name the humorous wordplay device (starts with 'p')",
+        sentenceBefore: "Replacing 'say' with 'sleigh' or 'yourself' with 'your elf' for humorous double meaning is a ",
+        bracketCue: "(p _ _ — humorous play on words)",
+        sentenceAfter: ".",
+        placeholder: "Type the 3-letter term...",
+        accepted: ["pun"],
+        displayAnswer: "pun",
+        hint: "A short 3-letter word starting with 'p': a joke exploiting different meanings or similar sounds of words.",
+        explanation: "A 'pun' uses festive wordplay to create warmth, humour, and shareability on social media."
+      },
+      {
+        id: 14,
+        topic: 2,
+        pattern: "[Device: Short Memorable Brand Motto — starts with 's']",
+        speaker: "SAINSBURY'S 1914 CAMPAIGN TAGLINE",
+        context: "At the close of the 1914 Christmas Truce film, three simple words fade onto the winter sky: 'Christmas is for sharing.'",
+        instruction: "Name the short, memorable motto of an advertising campaign (starts with 's')",
+        sentenceBefore: "The concise, memorable phrase 'Christmas is for sharing' functions as the campaign’s ",
+        bracketCue: "(s _ _ _ _ _ — memorable brand tagline)",
+        sentenceAfter: ".",
+        placeholder: "Type the 6-letter term...",
+        accepted: ["slogan", "tagline"],
+        displayAnswer: "slogan",
+        hint: "Starts with 's' (6 letters): a short, striking phrase used in advertising to sum up a campaign's core message.",
+        explanation: "A 'slogan' distils the entire narrative of the commercial into four unforgettable words."
+      },
+      {
+        id: 15,
+        topic: 2,
+        pattern: "[Device: Direct Command Verb — starts with 'i']",
+        speaker: "CHRISTMAS CALL-TO-ACTION COPY",
+        context: "Retail posters encourage shoppers with direct action verbs: 'Share the joy. Taste the tradition. Unwrap a little magic.'",
+        instruction: "Name the grammatical verb form used for direct commands (starts with 'i')",
+        sentenceBefore: "Using direct command verbs such as 'Share', 'Taste', and 'Unwrap' employs the ",
+        bracketCue: "(i _ _ _ _ _ _ _ _ _ — command verb form)",
+        sentenceAfter: " mood to spur consumers into action.",
+        placeholder: "Type the 10-letter term...",
+        accepted: ["imperative", "imperatives", "imperative mood"],
+        displayAnswer: "imperative",
+        checkpointDigitIndex: 2,
+        checkpointDigitValue: "1",
+        hint: "Starts with 'i' (10 letters): the grammatical form used to give orders, instructions, or invitations.",
+        explanation: "The 'imperative' directly addresses the viewer and encourages immediate action. Checkpoint 3 unlocked — Tin Digit 3 is 1!"
+      },
+
+      // ==================== STAGE 4: BRAND HERITAGE & ETHICS (16-20) ====================
+      {
+        id: 16,
+        topic: 3,
+        pattern: "[Technique: Giving Human Traits to Objects — starts with 'p']",
+        speaker: "FESTIVE VISUAL METAPHORS",
+        context: "In classic British Christmas adverts, snowmen fall in love, carrots go on heroic adventures, and robins guide soldiers home.",
+        instruction: "Name the technique of giving human feelings or actions to animals/objects (starts with 'p')",
+        sentenceBefore: "Giving human emotions and behaviour to a robin or a snowman is an example of ",
+        bracketCue: "(p _ _ _ _ _ _ _ _ _ _ _ _ _ _ — human traits in non-humans)",
+        sentenceAfter: ".",
+        placeholder: "Type the 15-letter term...",
+        accepted: ["personification", "anthropomorphism"],
+        displayAnswer: "personification",
+        hint: "Starts with 'p' (15 letters): attributing human characteristics, emotions, or intentions to non-human things.",
+        explanation: "'Personification' creates instant charm and emotional attachment in family-oriented Christmas adverts."
+      },
+      {
+        id: 17,
+        topic: 3,
+        pattern: "[Technique: Creating Solidarity with 'We / Our / Us' — 2 words: 'i________ p_______']",
+        speaker: "UNITING THE AUDIENCE",
+        context: "The narrator reflects: 'When we open our hearts and share what we have, Christmas brings us together.'",
+        instruction: "Name the 2-word grammatical technique using 'we', 'our', and 'us'",
+        sentenceBefore: "Using words like 'we', 'our', and 'us' to build solidarity between the brand and the viewer is called an ",
+        bracketCue: "(i _ _ _ _ _ _ _ _  p _ _ _ _ _ _)",
+        sentenceAfter: ".",
+        placeholder: "2 words: inclusive ...",
+        accepted: ["inclusive pronoun", "inclusive pronouns", "inclusive language"],
+        displayAnswer: "inclusive pronoun",
+        hint: "Two words: 'inclusive' + 'pronoun' — pronouns that include both the speaker and the audience together.",
+        explanation: "Using an 'inclusive pronoun' ('we', 'our', 'us') fosters community spirit—especially meaningful in a campaign about sharing."
+      },
+      {
+        id: 18,
+        topic: 3,
+        pattern: "[Marketing Strategy: Brand + Charity Collaboration — 2 words: 'c______ p__________']",
+        speaker: "FINAL CREDIT — THE ROYAL BRITISH LEGION",
+        context: "The final title card reveals: 'Made in partnership with The Royal British Legion', with all profits from the chocolate bar donated to support veterans and their families.",
+        instruction: "Complete the 2-word ethical marketing phrase (c _ _ _ _ _ _  p _ _ _ _ _ _ _ _ _ _)",
+        sentenceBefore: "Joining forces with The Royal British Legion so product sales fund a good cause is an example of a ",
+        bracketCue: "(c _ _ _ _ _ _  p _ _ _ _ _ _ _ _ _ _)",
+        sentenceAfter: ".",
+        placeholder: "2 words: charity ...",
+        accepted: ["charity partnership", "cause-related marketing", "cause related marketing"],
+        displayAnswer: "charity partnership",
+        hint: "Two words ('charity' + 'partnership'): when a commercial brand teams up with a non-profit charity.",
+        explanation: "A 'charity partnership' (or cause-related marketing) aligns a brand with genuine social generosity at Christmas."
+      },
+      {
+        id: 19,
+        topic: 3,
+        pattern: "[Marketing Strategy: Prompting Viewer Next Steps — 3 words: 'c___ t_ a_____']",
+        speaker: "END SCREEN — '#CHRISTMASISFORSHARING'",
+        context: "At the end of the YouTube film, interactive cards invite viewers: 'See the making of our Christmas ad • Watch the story behind our Christmas ad • #ChristmasIsForSharing'.",
+        instruction: "Name the 3-word marketing term for prompting viewers to click, share, or donate",
+        sentenceBefore: "Inviting viewers to click behind-the-scenes videos or use '#ChristmasIsForSharing' serves as a digital ",
+        bracketCue: "(c _ _ _  t _  a _ _ _ _ _)",
+        sentenceAfter: ".",
+        placeholder: "3 words: call to ...",
+        accepted: ["call to action", "call-to-action"],
+        displayAnswer: "call to action",
+        hint: "Three words ('call to action'): a prompt encouraging the audience to take an immediate next step.",
+        explanation: "A 'call to action' (CTA) turns passive viewers into active participants who share the story and support the charity."
+      },
+      {
+        id: 20,
+        topic: 3,
+        pattern: "[Advertising Style: Story-Driven Rather Than Hard-Sell — 2 words: 's___ s______']",
+        speaker: "CAMPAIGN STRATEGY SUMMARY",
+        context: "Notice that throughout the 3-minute 1914 Truce film, no price tags, discounts, or supermarket aisles are shown—only a moving historical story ending with a subtle brand logo.",
+        instruction: "Name the 2-word persuasive approach that avoids aggressive sales pressure (s _ _ _  s _ _ _ _ _ _)",
+        sentenceBefore: "Building emotional goodwill through a touching film rather than shouting prices or discounts is known as ",
+        bracketCue: "(s _ _ _  s _ _ _ _ _ _ — gentle, indirect persuasion)",
+        sentenceAfter: ".",
+        placeholder: "2 words: soft ...",
+        accepted: ["soft selling", "soft sell", "soft-selling", "soft-sell"],
+        displayAnswer: "soft selling",
+        checkpointDigitIndex: 3,
+        checkpointDigitValue: "4",
+        hint: "Two words ('soft' + 'selling', the opposite of 'hard selling'): subtle, emotional persuasion without aggressive sales pitches.",
+        explanation: "'Soft selling' wins long-term trust and brand loyalty through storytelling. Checkpoint 4 unlocked — Tin Digit 4 is 4!"
+      }
+    ];
+
+    const SECRET_VAULT_CODE = "1914";
+
+    // =========================================================================
+    // 3. APPLICATION STATE
+    // =========================================================================
+    const state = {
+      studentName: "",
+      studentClass: "",
+      currentIndex: 0,
+      baseScore: 0,
+      bonusScore: 0,
+      penaltyScore: 0,
+      translationAttemptsBlocked: 0,
+      vaultDigits: [null, null, null, null],
+      keypadBuffer: "",
+      challengeStates: CHALLENGES.map(() => ({
+        attempts: 0,
+        solved: false,
+        failedOut: false,
+        hintUsed: false,
+        userAnswer: ""
+      }))
+    };
+
+    // =========================================================================
+    // 4. ANTI-TRANSLATION SHIELD (MUTATION OBSERVER, SNAPSHOTS & LOCKDOWN)
+    // =========================================================================
+    (function initAntiTranslationShield() {
+      let bannerTimer = null;
+      let lastIncidentTimestamp = 0;
+
+      const introLeadEl = document.getElementById("intro-lead");
+      const introBodyEl = document.getElementById("intro-body");
+      if (introLeadEl) introLeadEl.textContent = scrambleForTranslators(introLeadEl.textContent);
+      if (introBodyEl) introBodyEl.textContent = scrambleForTranslators(introBodyEl.textContent);
+
+      const domTextSnapshots = new WeakMap();
+      function captureSnapshots(root) {
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+        let node;
+        while ((node = walker.nextNode())) {
+          if (node.nodeValue && node.nodeValue.trim().length > 0) {
+            domTextSnapshots.set(node, node.nodeValue);
+          }
+        }
+      }
+      captureSnapshots(document.body);
+
+      function recordTranslationAttempt(customMsg) {
+        const now = Date.now();
+        if (now - lastIncidentTimestamp > 800) {
+          state.translationAttemptsBlocked += 1;
+          lastIncidentTimestamp = now;
+        }
+
+        const banner = document.getElementById("security-banner");
+        const textEl = document.getElementById("security-banner-text");
+        if (banner && textEl) {
+          textEl.textContent =
+            customMsg ||
+            `AUTO-TRANSLATION BLOCKED — British English Locked (Blocked: ${state.translationAttemptsBlocked}).`;
+          banner.classList.remove("hidden");
+          clearTimeout(bannerTimer);
+          bannerTimer = setTimeout(() => {
+            banner.classList.add("hidden");
+          }, 4200);
+        }
+
+        const sumEl = document.getElementById("summary-translation-attempts");
+        if (sumEl) {
+          sumEl.textContent = `${state.translationAttemptsBlocked} blocked`;
+        }
+      }
+
+      function enforceHtmlAttributes() {
+        const htmlEl = document.documentElement;
+        if (htmlEl.getAttribute("lang") !== "en-GB") htmlEl.setAttribute("lang", "en-GB");
+        if (htmlEl.getAttribute("translate") !== "no") htmlEl.setAttribute("translate", "no");
+        if (!htmlEl.classList.contains("notranslate")) htmlEl.classList.add("notranslate");
+
+        if (htmlEl.classList.contains("translated-ltr") || htmlEl.classList.contains("translated-rtl")) {
+          htmlEl.classList.remove("translated-ltr", "translated-rtl");
+          recordTranslationAttempt();
+          rollbackAllText();
+        }
+      }
+
+      function rollbackAllText() {
+        const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+        let node;
+        while ((node = walker.nextNode())) {
+          const original = domTextSnapshots.get(node);
+          if (original && node.nodeValue !== original) {
+            node.nodeValue = original;
+          }
+        }
+        const gameScreen = document.getElementById("screen-game");
+        if (gameScreen && !gameScreen.classList.contains("hidden") && typeof renderChallenge === "function") {
+          renderChallenge(true);
+        }
+      }
+
+      const observer = new MutationObserver((mutations) => {
+        let detected = false;
+
+        for (const mutation of mutations) {
+          if (mutation.type === "attributes" && mutation.target === document.documentElement) {
+            enforceHtmlAttributes();
+          }
+
+          if (mutation.type === "childList") {
+            mutation.addedNodes.forEach((node) => {
+              if (node.nodeType === Node.ELEMENT_NODE) {
+                const tag = node.tagName ? node.tagName.toUpperCase() : "";
+                const id = node.id || "";
+                const cls = typeof node.className === "string" ? node.className : "";
+                if (
+                  tag === "FONT" ||
+                  id.startsWith("goog-gt-") ||
+                  cls.includes("goog-te-") ||
+                  cls.includes("skiptranslate")
+                ) {
+                  detected = true;
+                  if (tag === "FONT" && node.parentNode) {
+                    while (node.firstChild) {
+                      node.parentNode.insertBefore(node.firstChild, node);
+                    }
+                    node.parentNode.removeChild(node);
+                  } else if (node.parentNode) {
+                    node.parentNode.removeChild(node);
+                  }
+                }
+              }
+            });
+          }
+
+          if (mutation.type === "characterData") {
+            const target = mutation.target;
+            const original = domTextSnapshots.get(target);
+            if (original && target.nodeValue !== original) {
+              target.nodeValue = original;
+              detected = true;
+            }
+          }
+        }
+
+        if (detected) {
+          recordTranslationAttempt();
+          rollbackAllText();
+        }
+      });
+
+      observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["lang", "class", "translate"],
+        childList: true,
+        characterData: true,
+        subtree: true
+      });
+
+      setInterval(enforceHtmlAttributes, 1200);
+
+      document.addEventListener("contextmenu", function (e) {
+        const tag = e.target && e.target.tagName ? e.target.tagName.toUpperCase() : "";
+        if (tag !== "INPUT" && tag !== "TEXTAREA") {
+          e.preventDefault();
+          recordTranslationAttempt("AUTO-TRANSLATION BLOCKED — Context menu disabled on campaign briefs.");
+        }
+      });
+
+      document.addEventListener("copy", function (e) {
+        const gameHidden = document.getElementById("screen-game").classList.contains("hidden");
+        const completeHidden = document.getElementById("screen-complete").classList.contains("hidden");
+        if (!gameHidden && completeHidden) {
+          e.preventDefault();
+          recordTranslationAttempt("AUTO-TRANSLATION BLOCKED — Prompt copying is disabled during briefs.");
+        }
+      });
+    })();
+
+    // =========================================================================
+    // 5. HIGH-DPI HTML5 CANVAS RENDERER FOR COMMERCIAL SCENE / COPY CONTEXT
+    // =========================================================================
+    let activeCanvasQuoteText = "";
+
+    function renderQuoteOnCanvas(quoteText) {
+      activeCanvasQuoteText = quoteText;
+      const canvas = document.getElementById("quote-canvas");
+      const wrapper = document.getElementById("quote-canvas-wrapper");
+      if (!canvas || !wrapper) return;
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 3);
+      const containerWidth = Math.max(wrapper.clientWidth || 300, 250);
+      const padX = containerWidth < 420 ? 14 : 20;
+      const padY = containerWidth < 420 ? 15 : 18;
+      const fontSize = containerWidth < 420 ? 15 : 18;
+      const lineHeight = Math.round(fontSize * 1.46);
+
+      const ctx = canvas.getContext("2d");
+      ctx.font = `italic 600 ${fontSize}px "Cormorant Garamond", Georgia, serif`;
+
+      const maxTextWidth = containerWidth - padX * 2;
+      const words = quoteText.split(" ");
+      const lines = [];
+      let currentLine = "";
+
+      for (let i = 0; i < words.length; i++) {
+        const testLine = currentLine ? currentLine + " " + words[i] : words[i];
+        const metrics = ctx.measureText(testLine);
+        if (metrics.width > maxTextWidth && currentLine) {
+          lines.push(currentLine);
+          currentLine = words[i];
+        } else {
+          currentLine = testLine;
+        }
+      }
+      if (currentLine) lines.push(currentLine);
+
+      const totalHeight = padY * 2 + lines.length * lineHeight;
+
+      canvas.width = Math.floor(containerWidth * dpr);
+      canvas.height = Math.floor(totalHeight * dpr);
+      canvas.style.width = containerWidth + "px";
+      canvas.style.height = totalHeight + "px";
+
+      ctx.scale(dpr, dpr);
+
+      ctx.fillStyle = "#fffdf8";
+      ctx.fillRect(0, 0, containerWidth, totalHeight);
+
+      ctx.fillStyle = "#b91c1c";
+      ctx.fillRect(0, 0, 4, totalHeight);
+
+      ctx.font = `italic 600 ${fontSize}px "Cormorant Garamond", Georgia, serif`;
+      ctx.fillStyle = "#1c1917";
+      ctx.textBaseline = "top";
+
+      lines.forEach((line, index) => {
+        ctx.fillText(line, padX, padY + index * lineHeight);
+      });
+    }
+
+    window.addEventListener("resize", () => {
+      const gameScreen = document.getElementById("screen-game");
+      if (gameScreen && !gameScreen.classList.contains("hidden") && activeCanvasQuoteText) {
+        renderQuoteOnCanvas(activeCanvasQuoteText);
+      }
+    });
+
+    // =========================================================================
+    // 6. SCREEN NAVIGATION & REGISTRATION
+    // =========================================================================
+    document.getElementById("start-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const nameVal = document.getElementById("input-student-name").value.trim();
+      const classVal = document.getElementById("input-student-class").value.trim();
+      const errEl = document.getElementById("intro-error");
+
+      if (!nameVal || !classVal) {
+        errEl.classList.remove("hidden");
+        return;
+      }
+
+      errEl.classList.add("hidden");
+      state.studentName = nameVal;
+      state.studentClass = classVal;
+
+      document.getElementById("screen-intro").classList.add("hidden");
+      document.getElementById("screen-game").classList.remove("hidden");
+      renderChallenge();
+      updateHUD();
+    });
+
+    function openVaultModal() {
+      document.getElementById("screen-game").classList.add("hidden");
+      document.getElementById("screen-vault").classList.remove("hidden");
+      updateVaultClueCards();
+      renderKeypadDisplay();
+    }
+
+    function returnToChallenges() {
+      document.getElementById("screen-vault").classList.add("hidden");
+      document.getElementById("screen-game").classList.remove("hidden");
+      renderChallenge();
+    }
+
+    // =========================================================================
+    // 7. HUD & 4-STAGE NAVIGATION RENDERING
+    // =========================================================================
+    function updateHUD() {
+      const total = state.baseScore + state.bonusScore - state.penaltyScore;
+      document.getElementById("hud-total").textContent = total;
+      document.getElementById("hud-base").innerHTML = `${state.baseScore}<span class="text-emerald-400/60">/200</span>`;
+      document.getElementById("hud-bonus").textContent = `+${state.bonusScore}`;
+      document.getElementById("hud-penalty").textContent = state.penaltyScore > 0 ? `-${state.penaltyScore}` : "0";
+
+      const completedCount = state.challengeStates.filter(s => s.solved || s.failedOut).length;
+      const counterEl = document.getElementById("progress-counter");
+      if (counterEl) {
+        counterEl.textContent = `Completed: ${completedCount} / ${CHALLENGES.length}`;
+      }
+
+      ["hud-vault-desktop", "hud-vault-mobile"].forEach((id, idx) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const sizeCls = idx === 1 ? "w-6 h-7 rounded" : "w-6 h-8 rounded-md";
+        el.innerHTML = state.vaultDigits.map(d =>
+          d !== null
+            ? `<span class="${sizeCls} flex items-center justify-center vault-unlocked">${d}</span>`
+            : `<span class="${sizeCls} flex items-center justify-center vault-locked">?</span>`
+        ).join("");
+      });
+    }
+
+    function renderNavigation() {
+      const ch = CHALLENGES[state.currentIndex];
+      const topic = TOPICS[ch.topic];
+
+      document.getElementById("topic-badge").textContent = `STAGE ${topic.id + 1} OF 4`;
+      document.getElementById("topic-title").textContent = scrambleForTranslators(topic.title);
+      document.getElementById("topic-subtitle").textContent = scrambleForTranslators(topic.subtitle);
+      document.getElementById("topic-illustration").innerHTML = TOPIC_SVGS[topic.id];
+
+      const tabsEl = document.getElementById("topic-tabs");
+      tabsEl.innerHTML = TOPICS.map(t => {
+        const active = t.id === ch.topic;
+        const unlocked = state.vaultDigits[t.digitIndex] !== null;
+        return `
+          <button
+            type="button"
+            onclick="jumpToTopic(${t.id})"
+            class="px-3 py-2 rounded-xl text-left text-xs font-semibold border transition cursor-pointer flex items-center justify-between ${
+              active
+                ? "bg-red-900/70 border-amber-400 text-amber-200"
+                : "bg-[#0e291e] border-emerald-800 text-emerald-200/75 hover:border-emerald-600 hover:text-white"
+            }"
+          >
+            <span class="truncate">${t.short}</span>
+            <span class="ml-1 font-mono-code text-[11px] ${unlocked ? "text-amber-300" : "text-emerald-500/60"}">
+              ${unlocked ? `[${state.vaultDigits[t.digitIndex]}]` : "[?]"}
+            </span>
+          </button>
+        `;
+      }).join("");
+
+      const pillsEl = document.getElementById("challenge-pills");
+      pillsEl.innerHTML = CHALLENGES.map((item, idx) => {
+        const st = state.challengeStates[idx];
+        const isCurrent = idx === state.currentIndex;
+        let cls = "bg-[#0e291e] border-emerald-800 text-emerald-200/75 hover:border-emerald-500";
+        if (st.solved) cls = "bg-emerald-500/25 border-emerald-400/70 text-emerald-200";
+        else if (st.failedOut) cls = "bg-rose-500/25 border-rose-400/70 text-rose-200";
+        if (isCurrent) cls += " ring-2 ring-amber-400 font-bold text-white";
+
+        const isCp = typeof item.checkpointDigitIndex === "number";
+        return `
+          <button
+            type="button"
+            onclick="jumpToChallenge(${idx})"
+            title="Brief ${item.id}${isCp ? " (Keepsake Tin Digit Checkpoint)" : ""}"
+            class="w-8 h-8 rounded-lg border font-mono-code text-xs flex items-center justify-center transition cursor-pointer ${cls}"
+          >
+            ${item.id}
+          </button>
+        `;
+      }).join("");
+
+      document.getElementById("btn-prev").disabled = state.currentIndex === 0;
+      const nextBtn = document.getElementById("btn-next");
+      if (state.currentIndex === CHALLENGES.length - 1) {
+        nextBtn.innerHTML = "Open Keepsake Tin &#127873;";
+        nextBtn.onclick = openVaultModal;
+      } else {
+        nextBtn.innerHTML = "Next Brief &rarr;";
+        nextBtn.onclick = () => navigateChallenge(1);
+      }
+    }
+
+    function jumpToTopic(topicId) {
+      const idx = CHALLENGES.findIndex(c => c.topic === topicId);
+      if (idx !== -1) {
+        state.currentIndex = idx;
+        renderChallenge();
+      }
+    }
+
+    function jumpToChallenge(idx) {
+      state.currentIndex = idx;
+      renderChallenge();
+    }
+
+    function navigateChallenge(delta) {
+      const next = state.currentIndex + delta;
+      if (next >= 0 && next < CHALLENGES.length) {
+        state.currentIndex = next;
+        renderChallenge();
+      }
+    }
+
+    // =========================================================================
+    // 8. CHALLENGE RENDERING, HINTS & ANSWER VERIFICATION
+    // =========================================================================
+    function renderChallenge(preserveInputVal) {
+      const existingInput = document.getElementById("ans-input");
+      const preservedValue = preserveInputVal && existingInput ? existingInput.value : null;
+
+      renderNavigation();
+
+      const ch = CHALLENGES[state.currentIndex];
+      const st = state.challengeStates[state.currentIndex];
+      const isLocked = st.solved || st.failedOut;
+
+      document.getElementById("challenge-number-badge").textContent = `BRIEF ${ch.id} / ${CHALLENGES.length}`;
+      document.getElementById("challenge-pattern-badge").textContent = ch.pattern;
+      document.getElementById("attempts-badge").textContent = `Attempts: ${st.attempts} / 2`;
+
+      const cpTag = document.getElementById("checkpoint-tag");
+      if (typeof ch.checkpointDigitIndex === "number") {
+        cpTag.classList.remove("hidden");
+        cpTag.textContent = `🔑 TIN DIGIT ${ch.checkpointDigitIndex + 1} CHECKPOINT`;
+      } else {
+        cpTag.classList.add("hidden");
+      }
+
+      // Render Stage 1 Technique Bank on Briefs 1-5
+      const techBankBox = document.getElementById("technique-bank-box");
+      const techBankPills = document.getElementById("technique-bank-pills");
+      if (ch.topic === 0) {
+        techBankBox.classList.remove("hidden");
+        techBankPills.innerHTML = STAGE1_TECHNIQUE_BANK.map(term => {
+          const alreadyUsedElsewhere = CHALLENGES.some((item, idx) =>
+            item.topic === 0 &&
+            idx !== state.currentIndex &&
+            (state.challengeStates[idx].solved || state.challengeStates[idx].failedOut) &&
+            item.accepted.includes(term)
+          );
+          return `<span class="px-3 py-1 rounded-lg font-mono-code text-xs sm:text-sm font-bold border ${
+            alreadyUsedElsewhere
+              ? "bg-emerald-950/50 border-emerald-900 text-emerald-600 line-through"
+              : "bg-red-900/60 border-amber-400/50 text-amber-200"
+          }">${scrambleForTranslators(term)}</span>`;
+        }).join("");
+      } else {
+        techBankBox.classList.add("hidden");
+      }
+
+      document.getElementById("memo-speaker").innerHTML = `&#127916; ${scrambleForTranslators(ch.speaker)}`;
+      renderQuoteOnCanvas(ch.context);
+
+      document.getElementById("task-instruction").textContent = scrambleForTranslators(ch.instruction);
+
+      const safeBefore = scrambleForTranslators(ch.sentenceBefore);
+      const safeCue = ch.bracketCue
+        ? ` <span class="font-mono-code text-xs sm:text-sm font-bold text-amber-300 bg-red-950/70 border border-amber-400/40 px-2 py-0.5 rounded">${scrambleForTranslators(ch.bracketCue)}</span> `
+        : " ";
+      const safeAfter = scrambleForTranslators(ch.sentenceAfter);
+
+      document.getElementById("challenge-sentence").innerHTML = `
+        <span>${safeBefore}</span><span class="inline-block px-2.5 py-0.5 mx-1 rounded bg-[#123326] border-b-2 border-amber-400 font-mono-code text-amber-300 text-sm">____________</span>${safeCue}<span>${safeAfter}</span>
+      `;
+
+      const displayInputVal = preservedValue !== null ? preservedValue : (st.userAnswer || "");
+
+      document.getElementById("challenge-input-area").innerHTML = `
+        <label for="ans-input" class="block text-xs uppercase tracking-wider text-emerald-200 font-semibold mb-2">
+          Your Advertising Term / Technique (British English):
+        </label>
+        <input
+          id="ans-input"
+          type="text"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+          translate="no"
+          value="${escapeHtml(displayInputVal)}"
+          ${isLocked ? "disabled" : ""}
+          placeholder="${ch.placeholder}"
+          onkeydown="if(event.key==='Enter'){event.preventDefault();submitAnswer();}"
+          class="notranslate w-full sm:max-w-lg rounded-xl bg-[#0e291e] border border-emerald-600 focus:border-amber-400 focus:ring-2 focus:ring-amber-400/25 px-4 py-3 font-mono-code text-sm sm:text-base text-white placeholder-emerald-400/40 outline-none disabled:opacity-60"
+        />
+      `;
+
+      const hintBox = document.getElementById("hint-box");
+      const hintBtn = document.getElementById("btn-hint");
+      if (st.hintUsed) {
+        hintBox.classList.remove("hidden");
+        document.getElementById("hint-text").textContent = scrambleForTranslators(ch.hint);
+        hintBtn.disabled = true;
+        hintBtn.textContent = "💡 Copywriter Hint Unlocked (-2 pts)";
+      } else {
+        hintBox.classList.add("hidden");
+        hintBtn.disabled = isLocked;
+        hintBtn.textContent = "💡 Request Copywriter Hint (-2 pts)";
+      }
+
+      document.getElementById("btn-submit").disabled = isLocked;
+
+      const fb = document.getElementById("feedback-box");
+      if (st.solved) {
+        const bonusTxt = st.attempts === 1 ? " (+10 base + 5 first-try bonus!)" : " (+10 base points)";
+        const cpTxt = typeof ch.checkpointDigitIndex === "number"
+          ? `<div class="mt-2 font-mono-code text-xs font-bold text-amber-300">&#128275; TIN DIGIT ${ch.checkpointDigitIndex + 1} UNLOCKED: [ ${ch.checkpointDigitValue} ]</div>`
+          : "";
+        fb.className = "mb-5 rounded-xl p-4 text-sm leading-relaxed bg-emerald-950/75 border border-emerald-400/60 text-emerald-100";
+        fb.innerHTML = `<strong>&#10003; Spot on!</strong>${bonusTxt}<p class="mt-1 text-emerald-100/90">${scrambleForTranslators(ch.explanation)}</p>${cpTxt}`;
+      } else if (st.failedOut) {
+        const cpTxt = typeof ch.checkpointDigitIndex === "number"
+          ? `<div class="mt-2 font-mono-code text-xs font-bold text-amber-300">&#128275; TIN DIGIT ${ch.checkpointDigitIndex + 1} REVEALED: [ ${ch.checkpointDigitValue} ]</div>`
+          : "";
+        fb.className = "mb-5 rounded-xl p-4 text-sm leading-relaxed bg-red-950/75 border border-rose-400/60 text-rose-100";
+        fb.innerHTML = `<strong>&#10007; Maximum attempts reached.</strong> Accepted term: <span class="font-mono-code font-bold text-amber-300">${ch.displayAnswer}</span>.<p class="mt-1 text-rose-100/90">${scrambleForTranslators(ch.explanation)}</p>${cpTxt}`;
+      } else if (st.attempts === 1) {
+        fb.className = "mb-5 rounded-xl p-4 text-sm leading-relaxed bg-amber-950/75 border border-amber-400/60 text-amber-100";
+        fb.innerHTML = `<strong>&#9888; Not quite (-3 pts).</strong> Check the clue carefully (spelling, singular/plural, or exact rhetorical term). You have <strong>1 attempt remaining</strong>!`;
+      } else {
+        fb.className = "hidden";
+      }
+    }
+
+    function requestHint() {
+      const st = state.challengeStates[state.currentIndex];
+      if (st.hintUsed || st.solved || st.failedOut) return;
+      st.hintUsed = true;
+      state.penaltyScore += 2;
+      updateHUD();
+      renderChallenge();
+    }
+
+    function normalizeText(str) {
+      return (str || "")
+        .replace(/\u200C/g, "")
+        .toLowerCase()
+        .trim()
+        .replace(/[\u2018\u2019]/g, "'")
+        .replace(/[.!?]+$/g, "")
+        .replace(/\s+/g, " ");
+    }
+
+    function submitAnswer() {
+      const ch = CHALLENGES[state.currentIndex];
+      const st = state.challengeStates[state.currentIndex];
+      if (st.solved || st.failedOut) return;
+
+      const inputEl = document.getElementById("ans-input");
+      const rawVal = inputEl ? inputEl.value : "";
+      st.userAnswer = rawVal;
+
+      const norm = normalizeText(rawVal);
+      if (!norm) {
+        const fb = document.getElementById("feedback-box");
+        fb.className = "mb-5 rounded-xl p-3.5 text-xs sm:text-sm bg-[#0e291e] border border-amber-400/50 text-amber-300";
+        fb.textContent = "Please type an advertising technique or term first.";
+        return;
+      }
+
+      const isCorrect = ch.accepted.some(ans => normalizeText(ans) === norm);
+      st.attempts += 1;
+
+      if (isCorrect) {
+        st.solved = true;
+        state.baseScore += 10;
+        if (st.attempts === 1) {
+          state.bonusScore += 5;
+        }
+        if (typeof ch.checkpointDigitIndex === "number") {
+          state.vaultDigits[ch.checkpointDigitIndex] = ch.checkpointDigitValue;
+        }
+      } else {
+        state.penaltyScore += 3;
+        if (st.attempts >= 2) {
+          st.failedOut = true;
+          if (typeof ch.checkpointDigitIndex === "number") {
+            state.vaultDigits[ch.checkpointDigitIndex] = ch.checkpointDigitValue;
+          }
+        }
+      }
+
+      updateHUD();
+      renderChallenge();
+    }
+
+    // =========================================================================
+    // 9. 4-DIGIT 1914 KEEPSAKE TIN KEYPAD LOGIC
+    // =========================================================================
+    function updateVaultClueCards() {
+      state.vaultDigits.forEach((d, idx) => {
+        const el = document.getElementById(`vault-clue-${idx}`);
+        if (!el) return;
+        el.textContent = d !== null ? d : "?";
+        el.className = d !== null
+          ? "font-mono-code text-base font-bold text-amber-300"
+          : "font-mono-code text-base font-bold text-emerald-500/50";
+      });
+    }
+
+    function renderKeypadDisplay() {
+      const displayEl = document.getElementById("keypad-display");
+      const chars = state.keypadBuffer.split("");
+      let html = "";
+      for (let i = 0; i < 4; i++) {
+        const c = chars[i] || "_";
+        html += `<span class="w-12 h-14 rounded-xl bg-[#123326] border ${chars[i] ? "border-amber-400 text-amber-300" : "border-emerald-700 text-emerald-600"} flex items-center justify-center">${c}</span>`;
+      }
+      displayEl.innerHTML = html;
+    }
+
+    function pressDigit(d) {
+      if (state.keypadBuffer.length >= 4) return;
+      state.keypadBuffer += d;
+      renderKeypadDisplay();
+      const statusEl = document.getElementById("keypad-status");
+      statusEl.textContent = "Entering 4-digit code...";
+      statusEl.className = "text-xs text-emerald-200/75 mt-2.5 min-h-[1rem]";
+    }
+
+    function clearKeypad() {
+      state.keypadBuffer = "";
+      renderKeypadDisplay();
+      const statusEl = document.getElementById("keypad-status");
+      statusEl.textContent = "Display cleared.";
+      statusEl.className = "text-xs text-emerald-200/75 mt-2.5 min-h-[1rem]";
+    }
+
+    function checkVaultCode() {
+      const statusEl = document.getElementById("keypad-status");
+      const wrapEl = document.getElementById("keypad-display-wrap");
+
+      if (state.keypadBuffer.length < 4) {
+        statusEl.textContent = "Enter all 4 digits to unlock the keepsake tin.";
+        statusEl.className = "text-xs text-amber-300 mt-2.5 min-h-[1rem]";
+        return;
+      }
+
+      if (state.keypadBuffer === SECRET_VAULT_CODE) {
+        state.vaultDigits = ["1", "9", "1", "4"];
+        updateHUD();
+        showCompletionScreen();
+      } else {
+        wrapEl.classList.remove("shake-anim");
+        void wrapEl.offsetWidth;
+        wrapEl.classList.add("shake-anim");
+        statusEl.textContent = "LOCKED — Incorrect 4-digit code. Check your stage checkpoints.";
+        statusEl.className = "text-xs font-semibold text-rose-300 mt-2.5 min-h-[1rem]";
+        state.keypadBuffer = "";
+        renderKeypadDisplay();
+      }
+    }
+
+    document.addEventListener("keydown", function (e) {
+      const vaultOpen = !document.getElementById("screen-vault").classList.contains("hidden");
+      if (!vaultOpen) return;
+      if (e.key >= "0" && e.key <= "9") pressDigit(e.key);
+      else if (e.key === "Backspace" || e.key.toLowerCase() === "c") clearKeypad();
+      else if (e.key === "Enter") checkVaultCode();
+    });
+
+    // =========================================================================
+    // 10. COMPLETION SUMMARY & TEACHER CLIPBOARD EXPORT
+    // =========================================================================
+    function showCompletionScreen() {
+      document.getElementById("screen-vault").classList.add("hidden");
+      document.getElementById("screen-complete").classList.remove("hidden");
+
+      const nowStr = new Date().toLocaleString("en-GB", {
+        dateStyle: "medium",
+        timeStyle: "short"
+      });
+      const solvedCount = state.challengeStates.filter(s => s.solved).length;
+      const totalScore = state.baseScore + state.bonusScore - state.penaltyScore;
+
+      document.getElementById("summary-name").textContent = state.studentName;
+      document.getElementById("summary-class").textContent = state.studentClass;
+      document.getElementById("summary-date").textContent = nowStr;
+      document.getElementById("summary-completed").textContent = `${solvedCount} / ${CHALLENGES.length} briefs solved`;
+      document.getElementById("summary-base").textContent = `${state.baseScore} / 200 pts`;
+      document.getElementById("summary-bonus").textContent = `+${state.bonusScore} pts`;
+      document.getElementById("summary-penalty").textContent = state.penaltyScore > 0 ? `-${state.penaltyScore} pts` : "0 pts";
+      document.getElementById("summary-translation-attempts").textContent = `${state.translationAttemptsBlocked} blocked`;
+      document.getElementById("summary-total").textContent = `${totalScore} pts`;
+    }
+
+    function copyResultsForTeacher() {
+      const nowStr = document.getElementById("summary-date").textContent;
+      const solvedCount = state.challengeStates.filter(s => s.solved).length;
+      const totalScore = state.baseScore + state.bonusScore - state.penaltyScore;
+      const favouriteTechnique = (document.getElementById("exit-favourite-technique")?.value || "").trim() || "—";
+      const sharingMessage = (document.getElementById("exit-sharing-message")?.value || "").trim() || "—";
+      const trickyPoint = (document.getElementById("exit-tricky-point")?.value || "").trim() || "—";
+
+      const report = [
+        "=== CHRISTMAS IS FOR SHARING (Advertising Techniques & Language Escape Room) ===",
+        `Copywriter Name(s): ${state.studentName}`,
+        `Class & Number: ${state.studentClass}`,
+        `Date & Time: ${nowStr}`,
+        `1914 Keepsake Tin Code: ${SECRET_VAULT_CODE}`,
+        `Briefs Solved: ${solvedCount}/${CHALLENGES.length}`,
+        `Base Score: ${state.baseScore}/200 pts`,
+        `First-Try Bonuses: +${state.bonusScore} pts`,
+        `Penalties (Errors/Hints): -${state.penaltyScore} pts`,
+        `Blocked Translation Attempts: ${state.translationAttemptsBlocked}`,
+        `FINAL SCORE: ${totalScore} pts`,
+        "--- FESTIVE EXIT TICKET ---",
+        `Most Moving Technique: ${favouriteTechnique}`,
+        `Slogan & Charity Partnership: ${sharingMessage}`,
+        `To Practise More: ${trickyPoint}`
+      ].join("\n");
+
+      const textarea = document.createElement("textarea");
+      textarea.value = report;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand("copy");
+        document.getElementById("copy-toast").classList.remove("hidden");
+      } catch (err) {
+        console.error("Copy failed:", err);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+  </script>
+</body>
+</html>
